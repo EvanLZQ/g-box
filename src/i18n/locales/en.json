@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "home": "Home",
+    "models": "Models",
+    "customization": "Customization",
+    "useCases": "Use cases",
+    "gallery": "Gallery",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "cta": {
+    "emailUs": "Email for inquiries",
+    "requestQuote": "Contact for a quote"
+  },
+  "hero": {
+    "headline": "A portable, premium indoor golf experience.",
+    "subhead": "Moveable Golf Box for campsites, golf clubs, events, and backyards. Two models. Endless customization."
+  },
+  "pricing": {
+    "startingFrom": "Starting from",
+    "constraintsNote": "Starting price shown with constraints. Final pricing depends on model, options, and delivery."
+  },
+  "sections": {
+    "whatIsTitle": "What is Golf Box?",
+    "whatIsBody": "Golf Box is a moveable, independent box that delivers a complete indoor golf experience\u2014designed to be transported anywhere and customized to your needs.",
+    "featuresTitle": "Key features",
+    "useCasesTitle": "Perfect for",
+    "specsTitle": "Core specs",
+    "modelsTitle": "Two models, one philosophy",
+    "customTitle": "Customization, without limits"
+  },
+  "features": {
+    "cost": "Cost-effective entertainment upgrade",
+    "setup": "No setup time\u2014only transportation time",
+    "portable": "Portable & moveable footprint",
+    "custom": "Highly customizable interior"
+  },
+  "useCases": {
+    "camping": "Camping areas & resorts",
+    "clubs": "Driving ranges & golf clubs",
+    "events": "Events & activations",
+    "private": "Private buyers (backyard)"
+  },
+  "specs": {
+    "big": "Model A: H 4m \u00d7 W 4m \u00d7 D 8m",
+    "small": "Model B: H 3m \u00d7 W 3m \u00d7 D 5m",
+    "note": "Specs shown are exterior envelope. Interior layout and equipment vary by configuration."
+  },
+  "models": {
+    "title": "Models",
+    "subtitle": "Compare the two Golf Box sizes. Choose the footprint; we tailor the interior.",
+    "compareTitle": "Comparison",
+    "cardA": "Model A \u2014 4\u00d74\u00d78",
+    "cardB": "Model B \u2014 3\u00d73\u00d75",
+    "bestForA": "Best for business & events",
+    "bestForB": "Best for private backyards",
+    "table": {
+      "header": [
+        "",
+        "Model A (4\u00d74\u00d78)",
+        "Model B (3\u00d73\u00d75)"
+      ],
+      "rows": [
+        [
+          "Footprint",
+          "Larger capacity / premium events",
+          "Backyard-friendly"
+        ],
+        [
+          "Use cases",
+          "Campsites, clubs, activations",
+          "Private buyers, small venues"
+        ],
+        [
+          "Customization",
+          "High",
+          "High"
+        ],
+        [
+          "Transport",
+          "Trailer / flatbed",
+          "Trailer / flatbed"
+        ]
+      ]
+    }
+  },
+  "customization": {
+    "title": "Customization",
+    "subtitle": "Pick the experience. We\u2019ll build the interior around your space, brand, and goals.",
+    "items": [
+      {
+        "title": "Simulator & software",
+        "desc": "Choose your preferred simulator stack and projection setup."
+      },
+      {
+        "title": "Interior finish",
+        "desc": "Materials, lighting, acoustic treatment, premium feel."
+      },
+      {
+        "title": "Branding",
+        "desc": "Exterior wrap, signage, and campaign-ready visuals."
+      },
+      {
+        "title": "Power & comfort",
+        "desc": "Ventilation, heating/cooling options, and smart controls."
+      }
+    ],
+    "note": "Customization is handled via inquiry. Tell us your use case and timeline."
+  },
+  "gallery": {
+    "title": "Gallery",
+    "subtitle": "This page is ready for photos, videos, and diagrams. Drop your assets in later."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "How fast can it be deployed?",
+        "a": "There\u2019s no setup time after delivery\u2014only transportation time."
+      },
+      {
+        "q": "Can the interior be customized?",
+        "a": "Yes. Layout, equipment, finishes, and branding can be tailored."
+      },
+      {
+        "q": "Where do you ship?",
+        "a": "Canada and the U.S. (Canada-first)."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Tell us your location, timeline, and which model you\u2019re considering.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send"
+    },
+    "success": "Thanks! Your message is ready to send.",
+    "fallback": "Your email app will open with a pre-filled message."
+  },
+  "footer": {
+    "tagline": "Portable. Premium. Custom.",
+    "legalSoon": "Legal pages coming soon."
+  }
+}

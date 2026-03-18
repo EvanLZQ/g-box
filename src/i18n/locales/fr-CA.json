@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "models": "Modèles",
+    "customization": "Personnalisation",
+    "useCases": "Cas d’usage",
+    "gallery": "Galerie",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "cta": {
+    "emailUs": "Écrire pour informations",
+    "requestQuote": "Nous contacter pour un devis"
+  },
+  "hero": {
+    "headline": "Une expérience de golf intérieur portable et premium.",
+    "subhead": "Golf Box est une unité mobile pour campings, clubs, événements et cours arrière. Deux formats. Personnalisation illimitée."
+  },
+  "pricing": {
+    "startingFrom": "À partir de",
+    "constraintsNote": "Prix d’appel avec conditions. Le prix final dépend du modèle, des options et de la livraison."
+  },
+  "sections": {
+    "whatIsTitle": "Qu’est-ce que Golf Box?",
+    "whatIsBody": "Golf Box est une unité autonome et mobile offrant une expérience complète de golf intérieur—conçue pour être transportée partout et adaptée à vos besoins.",
+    "featuresTitle": "Caractéristiques clés",
+    "useCasesTitle": "Idéal pour",
+    "specsTitle": "Spécifications",
+    "modelsTitle": "Deux modèles, une même vision",
+    "customTitle": "Personnalisation sans limites"
+  },
+  "features": {
+    "cost": "Option divertissement rentable",
+    "setup": "Aucun temps d’installation—seulement le transport",
+    "portable": "Portable et déplaçable",
+    "custom": "Intérieur hautement personnalisable"
+  },
+  "useCases": {
+    "camping": "Campings & resorts",
+    "clubs": "Champs de pratique & clubs de golf",
+    "events": "Événements & activations",
+    "private": "Acheteurs privés (cour arrière)"
+  },
+  "specs": {
+    "big": "Modèle A : H 4 m × L 4 m × P 8 m",
+    "small": "Modèle B : H 3 m × L 3 m × P 5 m",
+    "note": "Les specs affichées sont l’enveloppe extérieure. L’aménagement intérieur varie selon la configuration."
+  },
+  "models": {
+    "title": "Modèles",
+    "subtitle": "Comparez les deux formats Golf Box. Choisissez l’encombrement; nous adaptons l’intérieur.",
+    "compareTitle": "Comparaison",
+    "cardA": "Modèle A — 4×4×8",
+    "cardB": "Modèle B — 3×3×5",
+    "bestForA": "Idéal pour entreprises & événements",
+    "bestForB": "Idéal pour cour arrière",
+    "table": {
+      "header": [
+        "",
+        "Modèle A (4×4×8)",
+        "Modèle B (3×3×5)"
+      ],
+      "rows": [
+        [
+          "Format",
+          "Plus grande capacité / événements premium",
+          "Convient aux cours arrière"
+        ],
+        [
+          "Cas d’usage",
+          "Campings, clubs, activations",
+          "Acheteurs privés, petits lieux"
+        ],
+        [
+          "Personnalisation",
+          "Élevée",
+          "Élevée"
+        ],
+        [
+          "Transport",
+          "Remorque / plateforme",
+          "Remorque / plateforme"
+        ]
+      ]
+    }
+  },
+  "customization": {
+    "title": "Personnalisation",
+    "subtitle": "Choisissez l’expérience. Nous concevons l’intérieur selon votre espace, votre marque et vos objectifs.",
+    "items": [
+      {
+        "title": "Simulateur & logiciel",
+        "desc": "Choisissez votre écosystème de simulateur et projection."
+      },
+      {
+        "title": "Finition intérieure",
+        "desc": "Matériaux, éclairage, acoustique, look premium."
+      },
+      {
+        "title": "Image de marque",
+        "desc": "Habillage extérieur, signalisation, visuels d’activation."
+      },
+      {
+        "title": "Énergie & confort",
+        "desc": "Ventilation, chauffage/clim, contrôles intelligents."
+      }
+    ],
+    "note": "La personnalisation se fait sur demande. Indiquez votre usage et votre échéancier."
+  },
+  "gallery": {
+    "title": "Galerie",
+    "subtitle": "Page prête pour photos, vidéos et schémas. Ajoutez vos médias plus tard."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "Quel est le délai de mise en service?",
+        "a": "Aucun temps d’installation après livraison—seulement le transport."
+      },
+      {
+        "q": "Peut-on personnaliser l’intérieur?",
+        "a": "Oui. Aménagement, équipements, finitions et branding."
+      },
+      {
+        "q": "Où livrez-vous?",
+        "a": "Canada et États-Unis (priorité Canada)."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Indiquez votre localisation, votre échéancier et le modèle envisagé.",
+    "form": {
+      "name": "Nom",
+      "email": "Courriel",
+      "message": "Message",
+      "send": "Envoyer"
+    },
+    "success": "Merci! Votre message est prêt à être envoyé.",
+    "fallback": "Votre application courriel s’ouvrira avec un message prérempli."
+  },
+  "footer": {
+    "tagline": "Portable. Premium. Sur mesure.",
+    "legalSoon": "Pages légales à venir."
+  }
+}
